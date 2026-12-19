@@ -1,0 +1,464 @@
+{
+  "active": true,
+  "id": "welcome-2026-12-19-v2",
+  "title": "Bazar Hisab অ্যাপে স্বাগতম",
+  "message": "ব্যবহার করে কেমন লাগলো? আপনার মতামত জানাবেন 🙏",
+  "translations": {
+    "bn": {
+      "title": "Bazar Hisab অ্যাপে স্বাগতম",
+      "message": "ব্যবহার করে কেমন লাগলো? আপনার মতামত জানাবেন 🙏"
+    },
+    "en": {
+      "title": "Welcome to Bazar Hisab App",
+      "message": "How do you like using it? Please share your feedback 🙏"
+    },
+    "hi": {
+      "title": "Bazar Hisab ऐप में आपका स्वागत है",
+      "message": "इस्तेमाल करके कैसा लगा? कृपया अपनी राय बताएं 🙏"
+    },
+    "ur": {
+      "title": "Bazar Hisab ایپ میں خوش آمدید",
+      "message": "استعمال کر کے کیسا لگا؟ براہ کرم اپنی رائے بتائیں 🙏"
+    },
+    "ar": {
+      "title": "مرحبًا بك في تطبيق Bazar Hisab",
+      "message": "كيف وجدت استخدامه؟ شاركنا رأيك من فضلك 🙏"
+    },
+    "es": {
+      "title": "Bienvenido a la app Bazar Hisab",
+      "message": "¿Qué te parece usarla? Comparte tu opinión, por favor 🙏"
+    },
+    "pt": {
+      "title": "Bem-vindo ao app Bazar Hisab",
+      "message": "O que achou de usar? Compartilhe sua opinião, por favor 🙏"
+    },
+    "id": {
+      "title": "Selamat datang di aplikasi Bazar Hisab",
+      "message": "Bagaimana pengalaman menggunakannya? Silakan bagikan pendapat Anda 🙏"
+    },
+    "tr": {
+      "title": "Bazar Hisab uygulamasına hoş geldiniz",
+      "message": "Kullanmak nasıl hissettirdi? Lütfen görüşünüzü paylaşın 🙏"
+    },
+    "fr": {
+      "title": "Bienvenue dans l'application Bazar Hisab",
+      "message": "Comment trouvez-vous son utilisation ? Partagez votre avis, s'il vous plaît 🙏"
+    },
+    "de": {
+      "title": "Willkommen in der Bazar Hisab App",
+      "message": "Wie gefällt Ihnen die Nutzung? Teilen Sie uns bitte Ihr Feedback mit 🙏"
+    },
+    "it": {
+      "title": "Benvenuto nell'app Bazar Hisab",
+      "message": "Come ti trovi a usarla? Condividi la tua opinione, per favore 🙏"
+    },
+    "ru": {
+      "title": "Добро пожаловать в приложение Bazar Hisab",
+      "message": "Как вам пользоваться приложением? Поделитесь, пожалуйста, своим мнением 🙏"
+    },
+    "ja": {
+      "title": "Bazar Hisab アプリへようこそ",
+      "message": "使ってみていかがですか？ぜひご意見をお聞かせください 🙏"
+    },
+    "ko": {
+      "title": "Bazar Hisab 앱에 오신 것을 환영합니다",
+      "message": "사용해 보니 어떠신가요? 의견을 남겨 주세요 🙏"
+    },
+    "zh": {
+      "title": "欢迎使用 Bazar Hisab 应用",
+      "message": "使用体验如何？请分享您的反馈 🙏"
+    },
+    "th": {
+      "title": "ยินดีต้อนรับสู่แอป Bazar Hisab",
+      "message": "ใช้แล้วรู้สึกอย่างไร? โปรดแบ่งปันความคิดเห็นของคุณ 🙏"
+    },
+    "vi": {
+      "title": "Chào mừng đến với ứng dụng Bazar Hisab",
+      "message": "Bạn thấy dùng thế nào? Hãy chia sẻ ý kiến của bạn nhé 🙏"
+    },
+    "ms": {
+      "title": "Selamat datang ke aplikasi Bazar Hisab",
+      "message": "Bagaimana pengalaman menggunakannya? Sila kongsikan pendapat anda 🙏"
+    },
+    "fa": {
+      "title": "به برنامه Bazar Hisab خوش آمدید",
+      "message": "استفاده از آن چطور بود؟ لطفاً نظرتان را بگویید 🙏"
+    },
+    "ta": {
+      "title": "Bazar Hisab செயலிக்கு வரவேற்கிறோம்",
+      "message": "பயன்படுத்தியது எப்படி இருந்தது? உங்கள் கருத்தைப் பகிரவும் 🙏"
+    },
+    "te": {
+      "title": "Bazar Hisab యాప్‌కు స్వాగతం",
+      "message": "వాడటం ఎలా అనిపించింది? దయచేసి మీ అభిప్రాయం తెలియజేయండి 🙏"
+    },
+    "ne": {
+      "title": "Bazar Hisab एपमा स्वागत छ",
+      "message": "प्रयोग गर्दा कस्तो लाग्यो? कृपया आफ्नो राय दिनुहोस् 🙏"
+    },
+    "sw": {
+      "title": "Karibu kwenye programu ya Bazar Hisab",
+      "message": "Unajisikiaje kuitumia? Tafadhali toa maoni yako 🙏"
+    },
+    "pa": {
+      "title": "Bazar Hisab ਐਪ ਵਿੱਚ ਤੁਹਾਡਾ ਸਵਾਗਤ ਹੈ",
+      "message": "ਵਰਤ ਕੇ ਕਿਵੇਂ ਲੱਗਿਆ? ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੀ ਰਾਏ ਦੱਸੋ 🙏"
+    },
+    "mr": {
+      "title": "Bazar Hisab ॲपमध्ये आपले स्वागत आहे",
+      "message": "वापरून कसे वाटले? कृपया तुमचे मत सांगा 🙏"
+    },
+    "gu": {
+      "title": "Bazar Hisab એપમાં તમારું સ્વાગત છે",
+      "message": "વાપરીને કેવું લાગ્યું? કૃપા કરીને તમારો અભિપ્રાય આપો 🙏"
+    },
+    "kn": {
+      "title": "Bazar Hisab ಆ್ಯಪ್‌ಗೆ ಸುಸ್ವಾಗತ",
+      "message": "ಬಳಸಿದ ಅನುಭವ ಹೇಗಿತ್ತು? ದಯವಿಟ್ಟು ನಿಮ್ಮ ಅಭಿಪ್ರಾಯ ಹಂಚಿಕೊಳ್ಳಿ 🙏"
+    },
+    "ml": {
+      "title": "Bazar Hisab ആപ്പിലേക്ക് സ്വാഗതം",
+      "message": "ഉപയോഗിച്ചപ്പോൾ എങ്ങനെ തോന്നി? ദയവായി നിങ്ങളുടെ അഭിപ്രായം അറിയിക്കുക 🙏"
+    },
+    "or": {
+      "title": "Bazar Hisab ଆପ୍‌କୁ ସ୍ୱାଗତ",
+      "message": "ବ୍ୟବହାର କରି କେମିତି ଲାଗିଲା? ଦୟାକରି ଆପଣଙ୍କ ମତାମତ ଜଣାନ୍ତୁ 🙏"
+    },
+    "as": {
+      "title": "Bazar Hisab এপলৈ স্বাগতম",
+      "message": "ব্যৱহাৰ কৰি কেনে লাগিল? অনুগ্ৰহ কৰি আপোনাৰ মতামত জনাওক 🙏"
+    },
+    "si": {
+      "title": "Bazar Hisab යෙදුමට සාදරයෙන් පිළිගනිමු",
+      "message": "භාවිතා කිරීම කොහොමද? කරුණාකර ඔබේ අදහස දන්වන්න 🙏"
+    },
+    "sd": {
+      "title": "Bazar Hisab ايپ ۾ ڀليڪار",
+      "message": "استعمال ڪري ڪيئن لڳو؟ مهرباني ڪري پنهنجي راءِ ٻڌايو 🙏"
+    },
+    "ks": {
+      "title": "Bazar Hisab ایپ منٛز خوش آمدید",
+      "message": "استعمال کرتھ کیہہ لگو؟ مہربانی کرتھ پنن رائے ونِو 🙏"
+    },
+    "mai": {
+      "title": "Bazar Hisab ऐप मे स्वागत अछि",
+      "message": "प्रयोग क' क' केहन लागल? कृपया अपन राय बताउ 🙏"
+    },
+    "kok": {
+      "title": "Bazar Hisab ॲपांत तुमचें स्वागत",
+      "message": "वापरून कशें दिसलें? कृपया तुमचो अभिप्राय सांगात 🙏"
+    },
+    "my": {
+      "title": "Bazar Hisab အက်ပ်မှ ကြိုဆိုပါသည်",
+      "message": "သုံးရတာ ဘယ်လိုနေလဲ? ကျေးဇူးပြု၍ သင့်အမြင်ကို မျှဝေပါ 🙏"
+    },
+    "km": {
+      "title": "សូមស្វាគមន៍មកកាន់កម្មវិធី Bazar Hisab",
+      "message": "ការប្រើប្រាស់យ៉ាងណាដែរ? សូមចែករំលែកមតិរបស់អ្នក 🙏"
+    },
+    "lo": {
+      "title": "ຍິນດີຕ້ອນຮັບສູ່ແອັບ Bazar Hisab",
+      "message": "ໃຊ້ແລ້ວຮູ້ສຶກແນວໃດ? ກະລຸນາແບ່ງປັນຄວາມຄິດເຫັນຂອງທ່ານ 🙏"
+    },
+    "tl": {
+      "title": "Maligayang pagdating sa Bazar Hisab app",
+      "message": "Kumusta ang paggamit nito? Pakibahagi ang iyong opinyon 🙏"
+    },
+    "jv": {
+      "title": "Sugeng rawuh ing aplikasi Bazar Hisab",
+      "message": "Piye rasane nggunakake? Mangga paringana panemu panjenengan 🙏"
+    },
+    "su": {
+      "title": "Wilujeng sumping di aplikasi Bazar Hisab",
+      "message": "Kumaha rasana ngagunakeunana? Mangga bagikeun pamadegan anjeun 🙏"
+    },
+    "ceb": {
+      "title": "Maayong pag-abot sa Bazar Hisab app",
+      "message": "Kumusta ang paggamit niini? Palihug ipaambit ang imong opinyon 🙏"
+    },
+    "zh-TW": {
+      "title": "歡迎使用 Bazar Hisab 應用程式",
+      "message": "使用體驗如何？請分享您的意見 🙏"
+    },
+    "yue": {
+      "title": "歡迎使用 Bazar Hisab 應用程式",
+      "message": "用落感覺點呀？請分享你嘅意見 🙏"
+    },
+    "mn": {
+      "title": "Bazar Hisab апп-д тавтай морил",
+      "message": "Хэрэглэхэд ямар байна вэ? Санал бодлоо хуваалцаарай 🙏"
+    },
+    "ug": {
+      "title": "Bazar Hisab دېتالىغا خۇش كەلدىڭىز",
+      "message": "ئىشلىتىش قانداق بولدى؟ پىكىرىڭىزنى ئېيتىپ بېرىڭ 🙏"
+    },
+    "kk": {
+      "title": "Bazar Hisab қолданбасына қош келдіңіз",
+      "message": "Қолдану қалай болды? Пікіріңізді бөлісіңіз 🙏"
+    },
+    "uz": {
+      "title": "Bazar Hisab ilovasiga xush kelibsiz",
+      "message": "Foydalanish qanday bo'ldi? Iltimos, fikringizni bildiring 🙏"
+    },
+    "ky": {
+      "title": "Bazar Hisab тиркемесине кош келиңиз",
+      "message": "Колдонуу кандай болду? Пикириңизди бөлүшүңүз 🙏"
+    },
+    "tg": {
+      "title": "Ба барномаи Bazar Hisab хуш омадед",
+      "message": "Истифодааш чӣ гуна буд? Лутфан фикратонро гӯед 🙏"
+    },
+    "az": {
+      "title": "Bazar Hisab tətbiqinə xoş gəlmisiniz",
+      "message": "İstifadə etmək necə idi? Zəhmət olmasa rəyinizi bildirin 🙏"
+    },
+    "tk": {
+      "title": "Bazar Hisab programmasyna hoş geldiňiz",
+      "message": "Ulanmak nähili boldy? Pikirleriňizi paýlaşyň 🙏"
+    },
+    "ps": {
+      "title": "د Bazar Hisab اپلیکیشن ته ښه راغلاست",
+      "message": "کارول یې څنګه وو؟ مهرباني وکړئ خپل نظر ووایاست 🙏"
+    },
+    "ku": {
+      "title": "Bi xêr hatî sepanê Bazar Hisab",
+      "message": "Bikaranîna wê çawa bû? Ji kerema xwe nêrîna xwe parve bike 🙏"
+    },
+    "ckb": {
+      "title": "بەخێربێیت بۆ ئەپی Bazar Hisab",
+      "message": "بەکارهێنانی چۆن بوو؟ تکایە بۆچوونەکەت بڵێ 🙏"
+    },
+    "dv": {
+      "title": "Bazar Hisab އެޕަށް މަރުޙަބާ",
+      "message": "ބޭނުންކުރުން ކިހިނެއް ހީވީ؟ ތިޔަ ބޭފުޅުންގެ ޚިޔާލު ބަޔާންކުރައްވާ 🙏"
+    },
+    "he": {
+      "title": "ברוכים הבאים לאפליקציית Bazar Hisab",
+      "message": "איך החוויה בשימוש? שתפו בבקשה את דעתכם 🙏"
+    },
+    "nl": {
+      "title": "Welkom bij de Bazar Hisab-app",
+      "message": "Hoe bevalt het gebruik? Deel alstublieft uw mening 🙏"
+    },
+    "pl": {
+      "title": "Witamy w aplikacji Bazar Hisab",
+      "message": "Jak się korzysta? Podziel się proszę swoją opinią 🙏"
+    },
+    "uk": {
+      "title": "Ласкаво просимо до застосунку Bazar Hisab",
+      "message": "Як вам користуватися? Поділіться, будь ласка, своєю думкою 🙏"
+    },
+    "cs": {
+      "title": "Vítejte v aplikaci Bazar Hisab",
+      "message": "Jak se vám používá? Podělte se prosím o svůj názor 🙏"
+    },
+    "sk": {
+      "title": "Vitajte v aplikácii Bazar Hisab",
+      "message": "Ako sa vám používa? Podeľte sa prosím o svoj názor 🙏"
+    },
+    "sl": {
+      "title": "Dobrodošli v aplikaciji Bazar Hisab",
+      "message": "Kako se vam zdi uporaba? Prosimo, delite svoje mnenje 🙏"
+    },
+    "hr": {
+      "title": "Dobrodošli u aplikaciju Bazar Hisab",
+      "message": "Kako vam se sviđa korištenje? Podijelite svoje mišljenje, molimo 🙏"
+    },
+    "sr": {
+      "title": "Добродошли у апликацију Bazar Hisab",
+      "message": "Како вам се свиђа коришћење? Поделите своје мишљење, молимо 🙏"
+    },
+    "bs": {
+      "title": "Dobrodošli u aplikaciju Bazar Hisab",
+      "message": "Kako vam se sviđa korištenje? Podijelite svoje mišljenje, molimo 🙏"
+    },
+    "bg": {
+      "title": "Добре дошли в приложението Bazar Hisab",
+      "message": "Как ви харесва използването? Споделете мнението си, моля 🙏"
+    },
+    "mk": {
+      "title": "Добредојдовте во апликацијата Bazar Hisab",
+      "message": "Како ви се допаѓа користењето? Споделете го вашето мислење, ве молам 🙏"
+    },
+    "sq": {
+      "title": "Mirë se vini në aplikacionin Bazar Hisab",
+      "message": "Si ju duket përdorimi? Ju lutemi ndani mendimin tuaj 🙏"
+    },
+    "el": {
+      "title": "Καλώς ήρθατε στην εφαρμογή Bazar Hisab",
+      "message": "Πώς σας φαίνεται η χρήση; Μοιραστείτε την άποψή σας, παρακαλώ 🙏"
+    },
+    "hu": {
+      "title": "Üdvözöljük a Bazar Hisab alkalmazásban",
+      "message": "Milyen a használata? Kérjük, ossza meg véleményét 🙏"
+    },
+    "ro": {
+      "title": "Bine ați venit în aplicația Bazar Hisab",
+      "message": "Cum vi se pare utilizarea? Vă rugăm să vă împărtășiți părerea 🙏"
+    },
+    "da": {
+      "title": "Velkommen til Bazar Hisab-appen",
+      "message": "Hvordan er det at bruge den? Del venligst din mening 🙏"
+    },
+    "sv": {
+      "title": "Välkommen till Bazar Hisab-appen",
+      "message": "Hur känns det att använda den? Dela gärna din åsikt 🙏"
+    },
+    "nb": {
+      "title": "Velkommen til Bazar Hisab-appen",
+      "message": "Hvordan er det å bruke den? Del gjerne meningen din 🙏"
+    },
+    "fi": {
+      "title": "Tervetuloa Bazar Hisab -sovellukseen",
+      "message": "Miltä käyttäminen tuntuu? Jaa mielipiteesi, kiitos 🙏"
+    },
+    "et": {
+      "title": "Tere tulemast Bazar Hisab rakendusse",
+      "message": "Kuidas kasutamine tundub? Palun jagage oma arvamust 🙏"
+    },
+    "lv": {
+      "title": "Laipni lūdzam Bazar Hisab lietotnē",
+      "message": "Kā patīk lietošana? Lūdzu, dalieties ar savu viedokli 🙏"
+    },
+    "lt": {
+      "title": "Sveiki atvykę į Bazar Hisab programėlę",
+      "message": "Kaip sekasi naudotis? Pasidalykite savo nuomone 🙏"
+    },
+    "ca": {
+      "title": "Benvingut a l'aplicació Bazar Hisab",
+      "message": "Què et sembla fer-la servir? Comparteix la teva opinió, si us plau 🙏"
+    },
+    "eu": {
+      "title": "Ongi etorri Bazar Hisab aplikaziora",
+      "message": "Nola iruditzen zaizu erabiltzea? Partekatu zure iritzia, mesedez 🙏"
+    },
+    "gl": {
+      "title": "Benvido á aplicación Bazar Hisab",
+      "message": "Que che parece usala? Comparte a túa opinión, por favor 🙏"
+    },
+    "ga": {
+      "title": "Fáilte go dtí aip Bazar Hisab",
+      "message": "Conas a bhraitheann sé á úsáid? Roinn do thuairim, le do thoil 🙏"
+    },
+    "cy": {
+      "title": "Croeso i ap Bazar Hisab",
+      "message": "Sut mae ei ddefnyddio? Rhannwch eich barn, os gwelwch yn dda 🙏"
+    },
+    "is": {
+      "title": "Velkomin í Bazar Hisab appið",
+      "message": "Hvernig líkar þér að nota það? Deildu skoðun þinni, takk 🙏"
+    },
+    "mt": {
+      "title": "Merħba fl-app Bazar Hisab",
+      "message": "Kif qed tħossok tużaha? Jekk jogħġbok aqsam l-opinjoni tiegħek 🙏"
+    },
+    "be": {
+      "title": "Сардэчна запрашаем у праграму Bazar Hisab",
+      "message": "Як вам карыстацца? Падзяліцеся, калі ласка, сваім меркаваннем 🙏"
+    },
+    "hy": {
+      "title": "Բարի գալուստ Bazar Hisab հավելված",
+      "message": "Ինչպե՞ս է օգտագործելը։ Խնդրում ենք կիսվել ձեր կարծիքով 🙏"
+    },
+    "ka": {
+      "title": "კეთილი იყოს თქვენი მობრძანება Bazar Hisab აპში",
+      "message": "როგორ მოგწონთ გამოყენება? გაგვიზიარეთ თქვენი აზრი 🙏"
+    },
+    "yi": {
+      "title": "ברוכים הבאים צו דער Bazar Hisab אַפּ",
+      "message": "ווי געפֿעלט אייך די באַניץ? טיילט ביטע מיט אייער מיינונג 🙏"
+    },
+    "am": {
+      "title": "ወደ Bazar Hisab መተግበሪያ እንኳን ደህና መጡ",
+      "message": "መጠቀም እንዴት ነው? እባክዎ አስተያየትዎን ያጋሩ 🙏"
+    },
+    "ha": {
+      "title": "Barka da zuwa manhajar Bazar Hisab",
+      "message": "Yaya amfani da ita yake? Da fatan za a raba ra'ayinka 🙏"
+    },
+    "yo": {
+      "title": "Kaabo si app Bazar Hisab",
+      "message": "Bawo ni lilo rẹ ṣe ri? Jọwọ pin ero rẹ 🙏"
+    },
+    "ig": {
+      "title": "Nnọọ na ngwa Bazar Hisab",
+      "message": "Kedu ka ojiji ya dị? Biko kesaa echiche gị 🙏"
+    },
+    "zu": {
+      "title": "Siyakwamukela kuhlelo lokusebenza lwe-Bazar Hisab",
+      "message": "Kunjani ukulisebenzisa? Sicela wabelane ngombono wakho 🙏"
+    },
+    "xh": {
+      "title": "Wamkelekile kwi-app ye-Bazar Hisab",
+      "message": "Kunjani ukuyisebenzisa? Nceda wabelane ngombono wakho 🙏"
+    },
+    "af": {
+      "title": "Welkom by die Bazar Hisab-app",
+      "message": "Hoe voel dit om dit te gebruik? Deel asseblief jou mening 🙏"
+    },
+    "so": {
+      "title": "Ku soo dhawoow app-ka Bazar Hisab",
+      "message": "Sidee isticmaalkiisu u yahay? Fadlan nala wadaag fikraddaada 🙏"
+    },
+    "om": {
+      "title": "Baga nagaan gara appii Bazar Hisab dhuftan",
+      "message": "Itti fayyadamuun akkam? Maaloo yaada keessan qoodaa 🙏"
+    },
+    "rw": {
+      "title": "Murakaza neza kuri porogaramu ya Bazar Hisab",
+      "message": "Kuyikoresha bimeze bite? Nyamuneka tanga igitekerezo cyawe 🙏"
+    },
+    "lg": {
+      "title": "Tukwaniriza ku app ya Bazar Hisab",
+      "message": "Okugikozesa kuli kutya? Nsaba ogabane endowooza yo 🙏"
+    },
+    "ny": {
+      "title": "Takulandirani ku pulogalamu ya Bazar Hisab",
+      "message": "Kugwiritsa ntchito kuli bwanji? Chonde gawani maganizo anu 🙏"
+    },
+    "st": {
+      "title": "Rea u amohela ho app ea Bazar Hisab",
+      "message": "Ho e sebelisa ho joang? Ka kopo arolelana maikutlo a hau 🙏"
+    },
+    "sn": {
+      "title": "Mauya kuapp yeBazar Hisab",
+      "message": "Kushandisa kwacho kwakadii? Ndapota goverai maonero enyu 🙏"
+    },
+    "ti": {
+      "title": "ናብ Bazar Hisab መተግበሪ እንቋዕ ብደሓን መጻእኩም",
+      "message": "ምጥቃም ከመይ ይስምዓኩም? በጃኹም ርእይቶኹም ኣካፍሉና 🙏"
+    },
+    "mg": {
+      "title": "Tongasoa eto amin'ny fampiharana Bazar Hisab",
+      "message": "Ahoana ny fampiasana azy? Zarao azafady ny hevitrao 🙏"
+    },
+    "ht": {
+      "title": "Byenveni nan aplikasyon Bazar Hisab",
+      "message": "Kijan itilizasyon an ye? Tanpri pataje opinyon ou 🙏"
+    },
+    "qu": {
+      "title": "Allin hamusqayki Bazar Hisab appman",
+      "message": "Imaynan utilizayqa? Ama hina kaychu, yuyayniykita willaway 🙏"
+    },
+    "gn": {
+      "title": "Eguahẽ porãite Bazar Hisab app-pe",
+      "message": "Mba'éichapa reñeñandu reiporúvo? Emombe'u ne remiandu, ajerure 🙏"
+    },
+    "eo": {
+      "title": "Bonvenon al la aplikaĵo Bazar Hisab",
+      "message": "Kiel estas uzi ĝin? Bonvolu dividi vian opinion 🙏"
+    },
+    "haw": {
+      "title": "E komo mai i ka polokalamu Bazar Hisab",
+      "message": "Pehea ka hoʻohana ʻana? E ʻoluʻolu e kaʻana like i kou manaʻo 🙏"
+    },
+    "sm": {
+      "title": "Afio mai i le app Bazar Hisab",
+      "message": "E faapefea ona faaaogaina? Faamolemole faasoa mai lou manatu 🙏"
+    },
+    "mi": {
+      "title": "Nau mai ki te taupānga Bazar Hisab",
+      "message": "He pēhea te whakamahi? Tēnā koa, tohatohahia ō whakaaro 🙏"
+    }
+  }
+}
